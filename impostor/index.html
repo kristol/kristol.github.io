@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- viewport-fit=cover lets the background reach under the notch; zoom stays enabled. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Impostor</title>
+    <meta name="description" content="A pass-the-phone party game. One word. One liar. Who can you trust?" />
+    <meta name="theme-color" content="#101014" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Impostor" />
+    <!-- Every path is relative, so the app works from any folder or repository subpath. -->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="menu-screen" class="screen menu">
+      <header class="menu-header">
+        <h1 class="title" aria-label="Impostor">
+          <span aria-hidden="true">IMPOST<span class="title-odd">O</span>R</span>
+        </h1>
+        <p class="subtitle">One word. One liar. Who can you trust?</p>
+      </header>
+
+      <div class="menu-controls">
+        <section class="setting" aria-labelledby="players-label">
+          <h2 id="players-label" class="setting-label">Players</h2>
+          <div class="stepper">
+            <button id="players-minus" class="stepper-button" type="button" aria-label="Fewer players">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+            </button>
+            <output id="player-count" class="stepper-value" aria-live="polite">5</output>
+            <button id="players-plus" class="stepper-button" type="button" aria-label="More players">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
+            </button>
+          </div>
+        </section>
+
+        <fieldset class="setting">
+          <legend class="setting-label">Word language</legend>
+          <div class="segmented">
+            <label>
+              <input type="radio" name="language" value="en" checked />
+              <span>English</span>
+            </label>
+            <label>
+              <input type="radio" name="language" value="hu" />
+              <span lang="hu">Magyar</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <button id="start-button" class="primary-button" type="button">START GAME</button>
+      </div>
+
+      <details class="rules">
+        <summary>HOW TO PLAY</summary>
+        <ol>
+          <li>Pass the phone around. Everyone privately sees the same secret word, except one player: the impostor.</li>
+          <li>Put the phone down. Going around the group, each player says exactly one word as a clue.</li>
+          <li>Prove you know the word without giving it away. The impostor has to bluff.</li>
+          <li>Discuss, then vote on who the impostor is.</li>
+          <li>Vote out an innocent player and the impostor wins. Catch the impostor, and they get one guess at the word to steal the win.</li>
+        </ol>
+      </details>
+    </main>
+
+    <main id="reveal-screen" class="screen reveal" hidden>
+      <header class="reveal-bar">
+        <button id="exit-button" class="exit-button" type="button" aria-label="Exit round">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+        <span class="reveal-logo" aria-hidden="true">IMPOSTOR</span>
+        <span id="progress" class="progress"></span>
+      </header>
+
+      <div class="reveal-prompt">
+        <h2>PASS THE PHONE</h2>
+        <p id="turn-prompt" aria-live="polite"></p>
+      </div>
+
+      <div class="card-area">
+        <div id="card" class="card">
+          <div class="card-inner">
+            <button id="card-front" class="card-face card-front" type="button">
+              <span class="card-mark" aria-hidden="true">?</span>
+              <span class="card-cta">TAP TO REVEAL</span>
+            </button>
+            <!-- Stays empty until the current player taps, and is emptied again on hide. -->
+            <div id="card-back" class="card-face card-back"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-action">
+        <p id="privacy-note" class="privacy-note">Make sure nobody else is looking.</p>
+        <button id="hide-button" class="primary-button" type="button" hidden>HIDE MY CARD</button>
+      </div>
+    </main>
+
+    <noscript>Impostor needs JavaScript to deal the cards.</noscript>
+    <script src="words.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

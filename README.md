@@ -11,3 +11,4 @@
 | [/hol_legyen_a_buli](https://kristol.github.io/hol_legyen_a_buli/) | Party vibe quiz |
 | [/november22](https://kristol.github.io/november22/) | Party invite + mystery hunt |
 | [/climber-quest](https://kristol.github.io/climber-quest/) | Climber Quest training app |
+| [/impostor](https://kristol.github.io/impostor/) | Impostor pass-the-phone party game |
