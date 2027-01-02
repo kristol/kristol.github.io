@@ -1,0 +1,287 @@
+@import url(../css_lib/navbar-footer.css);
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  font-family: "Heebo", sans-serif;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  color: white;
+  height: 100vh;
+}
+
+html,
+body {
+  overflow: hidden;
+  scroll-behavior: smooth;
+}
+
+.main {
+  height: 97vh;
+}
+
+.main h1 {
+  color: white;
+  font-size: 4vh;
+}
+
+@media (max-width: 500px) {
+  .main h1 {
+    font-size: 3vh;
+  }
+}
+
+.main a {
+  color: white;
+  text-decoration: none;
+  font-size: 4vh;
+}
+
+.main .buttons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+}
+
+.main .buttons a {
+  margin: 0 10px 0 10px;
+}
+
+.main .fileup {
+  border: 1px solid white;
+  display: inline-block;
+  cursor: pointer;
+  height: 37px;
+  width: 37px;
+}
+
+.main .fileup input {
+  display: none;
+}
+
+.main .text {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 100vh;
+}
+
+.main .name {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 100vh;
+}
+
+.main .name #name {
+  width: 40vw;
+  text-align: center;
+  padding: 5px;
+  font-size: 16px;
+  border-width: 0px;
+  border-color: #cccccc;
+  background-color: #ffffff;
+  color: #000000;
+  border-style: solid;
+  border-radius: 0px;
+  -webkit-box-shadow: 0px 0px 5px rgba(66, 66, 66, 0);
+          box-shadow: 0px 0px 5px rgba(66, 66, 66, 0);
+  text-shadow: 0px 0px 5px rgba(66, 66, 66, 0.75);
+}
+
+.main .name #name:focus {
+  outline: none;
+}
+
+@media (max-width: 900px) {
+  .main .name #name {
+    width: 70vw;
+  }
+}
+
+.main .links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 100vh;
+}
+
+.main .links #link {
+  width: 40vw;
+  text-align: center;
+  padding: 5px;
+  font-size: 16px;
+  border-width: 0px;
+  border-color: #cccccc;
+  background-color: #ffffff;
+  color: #000000;
+  border-style: solid;
+  border-radius: 0px;
+  -webkit-box-shadow: 0px 0px 5px rgba(66, 66, 66, 0);
+          box-shadow: 0px 0px 5px rgba(66, 66, 66, 0);
+  text-shadow: 0px 0px 5px rgba(66, 66, 66, 0.75);
+}
+
+.main .links #link:focus {
+  outline: none;
+}
+
+@media (max-width: 900px) {
+  .main .links #link {
+    width: 70vw;
+  }
+}
+
+.main .pics {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 100vh;
+}
+
+.main .email {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 100vh;
+}
+
+.main .email #email1 {
+  width: 40vw;
+  text-align: center;
+  padding: 5px;
+  font-size: 16px;
+  border-width: 0px;
+  border-color: #cccccc;
+  background-color: #ffffff;
+  color: #000000;
+  border-style: solid;
+  border-radius: 0px;
+  -webkit-box-shadow: 0px 0px 5px rgba(66, 66, 66, 0);
+          box-shadow: 0px 0px 5px rgba(66, 66, 66, 0);
+  text-shadow: 0px 0px 5px rgba(66, 66, 66, 0.75);
+}
+
+.main .email #email1:focus {
+  outline: none;
+}
+
+@media (max-width: 900px) {
+  .main .email #email1 {
+    width: 70vw;
+  }
+}
+
+.main .cheers {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 100vh;
+}
+
+.main .cont {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 10vh;
+}
+
+@media (max-width: 890px) {
+  .navbar {
+    position: fixed;
+    width: -moz-available;
+  }
+}
+
+.footer {
+  margin-top: 97vh;
+  position: fixed;
+  width: -moz-available;
+}
+/*# sourceMappingURL=unheard.css.map */

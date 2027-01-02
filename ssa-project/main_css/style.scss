@@ -1,0 +1,334 @@
+@import url(../css_lib/navbar-footer.css);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  overflow-x: hidden;
+  font-family: "Heebo", sans-serif;
+  height: calc(100vh - 100px);
+}
+h1 {
+  color: white;
+  font-size: 6vh;
+}
+p {
+  color: white;
+}
+img {
+  color: #fff;
+}
+.about-artist {
+  height: 500px;
+  background-image: url("../images/P1080508cutted5-s2.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 30px;
+  @media (max-width: 890px){
+    background-image: url("../images/aboutartist-min.jpg");
+  }
+}
+.artist-name {
+  margin: 30px 0 0 30px;
+  h1 {
+    font-size: 80px;
+    text-align: center;
+  }
+}
+.artist-desc {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  margin: 30px 30px 0 0;
+  max-width: 500px;
+  p {
+    text-align: justify;
+    text-justify: auto;
+    text-transform: uppercase;
+  }
+}
+.songs {
+  background-color: black;
+}
+.row0 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+.audio {
+  h1 {
+    font-size: 40px;
+    margin-left: 25px;
+    margin-bottom: 10px;
+  }
+  .links {
+    display: flex;
+    flex-direction: row;
+    img {
+      width: 40px;
+      height: 40px;
+      margin-left: 25px;
+    }
+  }
+}
+.social {
+  h1 {
+    font-size: 40px;
+    margin-right: 25px;
+    margin-bottom: 10px;
+  }
+  .links {
+    img {
+      width: 40px;
+      height: 40px;
+      margin-right: 25px;
+    }
+  }
+}
+.row1 {
+  margin-bottom: 20px;
+  h1 {
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+.ultimaterow {
+  display: flex;
+  flex-direction: row;
+}
+.row2 {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  flex-direction: row;
+  img {
+    width: 350px;
+    height: 350px;
+    margin: 20px 20px 5px 20px;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    border-radius: 0%;
+    &:hover {
+      -webkit-transform: scale(1.05);
+      -ms-transform: scale(1.05);
+      transform: scale(1.05);
+
+    }
+  }
+}
+.placeholder {
+  width: 350px;
+  height: 0px;
+  margin: 20px;
+}
+.item {
+  p {
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .countdown {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+}
+@media (max-width: 1180px) {
+  .about-artist {
+    flex-direction: column;
+    justify-content: none;
+  }
+  .artist-name {
+    margin: 0;
+    h1 {
+      font-size: 100px;
+      text-align: center;
+      padding-top: 30px;
+    }
+  }
+  .artist-desc {
+    p {
+      font-size: 13px;
+      padding-bottom: 40px;
+    }
+    margin: 0;
+    margin-bottom: 30px;
+    max-width: 600px;
+  }
+}
+@media (max-width: 620px) {
+  .artist-name {
+    h1 {
+      font-size: 80px;
+      text-align: center;
+      padding-top: 30px;
+    }
+  }
+  .artist-desc {
+    max-width: 480px;
+  }
+}
+@media (max-width: 500px) {
+  .artist-name {
+    h1 {
+      font-size: 63px;
+      text-align: center;
+      padding-top: 30px;
+    }
+  }
+  .artist-desc {
+    max-width: 380px;
+  }
+  .audio {
+    .links {
+      flex-direction: column;
+      .lin2 {
+        display: flex;
+        justify-content: center;
+      }
+    }
+  }
+}
+@media (max-width: 400px) {
+  .artist-name {
+    h1 {
+      font-size: 45px;
+      padding-top: 25px;
+    }
+  }
+  .artist-desc {
+    max-width: 290px;
+  }
+  .row2 {
+    img {
+      width: 250px;
+      height: 250px;
+    }
+  }
+  .placeholder {
+    width: 250px;
+    height: 0px;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .row0 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .audio {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    h1 {
+      font-size: 6vw;
+      margin-left: 0;
+    }
+    .links {
+      img {
+        width: 40px;
+        height: 40px;
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+	  .lin{
+		  margin-bottom: 10px;
+	  }
+    }
+  }
+  .social {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    h1 {
+      font-size: 6vw;
+      margin-right: 0;
+    }
+    .links {
+      img {
+        width: 40px;
+        height: 40px;
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 600px) {
+  .audio {
+    h1 {
+      margin-left: 0;
+    }
+  }
+  .social {
+    h1 {
+      margin-right: 0;
+    }
+  }
+}
+@media screen and (max-width: 1560px) {
+  .row2 {
+    img {
+      width: 300px;
+      height: 300px;
+    }
+  }
+  .placeholder {
+    width: 300px;
+    height: 0px;
+  }
+}
+@media screen and (max-width: 1450px) {
+  .ultimaterow {
+    flex-direction: row;
+  }
+  .row2 {
+    img {
+      width: 300px;
+      height: 300px;
+    }
+  }
+  .placeholder {
+    width: 300px;
+    height: 0px;
+  }
+}
+@media screen and (max-width: 1360px) {
+  .ultimaterow {
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 982px) {
+  .row2 {
+    img {
+      width: 400px;
+      height: 400px;
+    }
+  }
+  .placeholder {
+    width: 400px;
+    height: 0px;
+  }
+}
+@media screen and (max-width: 882px) {
+  .row2 {
+    img {
+      width: 350px;
+      height: 350px;
+    }
+  }
+  .placeholder {
+    width: 350px;
+    height: 0px;
+  }
+}
