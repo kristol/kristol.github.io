@@ -1,0 +1,41 @@
+@import url(linkstyle.css);
+.top {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(20%, rgba(0, 0, 0, 0)), to(black)), url(../images/VVGIRL-min.png);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 20%, black 100%), url(../images/VVGIRL-min.png);
+  background-size: 100%;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: cover;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+@media (max-width: 550px) {
+  h1 {
+    font-size: 15vw;
+  }
+}
+
+@media (max-width: 400px) {
+  .row {
+    padding-bottom: 10px;
+  }
+}
+
+@media (max-width: 550px) {
+  .socialmedias h1 {
+    font-size: 20px;
+  }
+}
+/*# sourceMappingURL=linkstyle2.css.map */

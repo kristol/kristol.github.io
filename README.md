@@ -12,3 +12,4 @@
 | [/november22](https://kristol.github.io/november22/) | Party invite + mystery hunt |
 | [/climber-quest](https://kristol.github.io/climber-quest/) | Climber Quest training app |
 | [/impostor](https://kristol.github.io/impostor/) | Impostor pass-the-phone party game |
+| [/ssa-project](https://kristol.github.io/ssa-project/) | The SSA Project music and artist site (archive) |

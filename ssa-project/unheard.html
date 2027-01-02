@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="images/icon2.ico" />
+
+    <link rel="stylesheet" href="main_css/unheard.css" />
+    <title>SSA_UNHEARD</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html"><img src="images/1.svg" alt="SSA_LOGO" /></a>
+      </div>
+      <a href="#" class="toggle-button">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </a>
+      <div class="navbar-links">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="audio.html">AUDIO</a></li>
+          <li><a href="clothing.html" class="dead">-CLOTHING-</a></li>
+          <li><a href="nft.html" class="dead">-nft-</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="account.html" class="dead">-ACCOUNT-</a></li>
+        </ul>
+      </div>
+      <div class="logo"></div>
+    </nav>
+    <div class="main">
+      <div class="text">
+        <div class="cont">
+          <h1>WELCOME TO "THE SSA PROJECT UNHEARD" UPLOAD PLATFORM</h1>
+          <h2>FILL IN THE REQUIRED INFORMATION TO SUBMIT YOUR SONG</h2>
+        </div>
+        <div class="buttons">
+          <a href="#names">UPLOAD</a>
+        </div>
+      </div>
+      
+
+      <section id="names"></section>
+      <div class="name">
+        <div class="cont">
+          <h1>YOUR ARTIST NAME</h1>
+          <input type="text" id="name" name="name" maxlength="60" />
+        </div>
+        <div class="buttons">
+          <a href="#links">NEXT</a>
+        </div>
+      </div>
+      <section id="links"></section>
+      <div class="links">
+        <div class="cont">
+          <h1>LINKS TO YOUR SONG</h1>
+          <input type="text" id="link" name="link" />
+        </div>
+        <div class="buttons">
+          <a href="#names">BACK</a>
+          <a href="#pics">NEXT</a>
+        </div>
+      </div>
+      <section id="pics"></section>
+      <div class="pics">
+        <div class="cont">
+          <h1>YOUR SONG'S COVER ART</h1>
+          <div class="fileup">
+            <input type="file" name="file" id="file" />
+          </div>
+        </div>
+        <div class="buttons">
+          <a href="#links">BACK</a>
+          <a href="#email">NEXT</a>
+        </div>
+      </div>
+      <section id="email"></section>
+      <div class="email">
+        <div class="cont">
+          <h1>YOUR EMAIL ADDRESS</h1>
+          <input type="email" id="email1" name="email" />
+        </div>
+        <div class="buttons">
+          <a href="#pics">BACK</a>
+          <a href="#cheers">SUBMIT</a>
+        </div>
+      </div>
+      <section id="cheers"></section>
+      <div class="cheers">
+        <div class="cont">
+          <h1>YOUR MUSIC HAS BEEN SUBMITTED</h1>
+        </div>
+
+        <a href="audio.html">BACK TO THE HOME PAGE</a>
+      </div>
+    </div>
+    <div class="footer">
+      <h1>THE_SSA_PROJECT</h1>
+      <h1><a href="contact.html">CONTACT</a></h1>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

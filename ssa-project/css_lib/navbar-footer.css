@@ -1,0 +1,220 @@
+.navbar {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  background-color: black;
+  color: whitesmoke;
+}
+
+@media (min-width: 890px) {
+  .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+  }
+}
+
+.navbar-links {
+  width: 100%;
+}
+
+.navbar-links ul {
+  margin: 0;
+  padding: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 100%;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+}
+
+.navbar-links li {
+  list-style: none;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: whitesmoke;
+  padding-right: 10vw;
+  margin-left: 20px;
+  display: block;
+  text-transform: uppercase;
+  font-size: 20px;
+}
+
+.navbar-links .dead {
+  text-decoration: line-through;
+  text-decoration-thickness: 0.2em;
+  pointer-events: none;
+}
+
+.logo img {
+  height: 60px;
+  padding: 10px 20px 5px 16px;
+}
+
+.toggle-button {
+  position: absolute;
+  top: 1.3rem;
+  right: 1rem;
+  display: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  width: 30px;
+  height: 25px;
+}
+
+.toggle-button .bar {
+  height: 3px;
+  width: 100%;
+  background-color: whitesmoke;
+  border-radius: 10px;
+}
+
+.footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: 30px;
+  background-color: #1a1a1a;
+  margin-top: 100px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: left;
+      -ms-flex-pack: left;
+          justify-content: left;
+}
+
+.footer h1 {
+  font-size: 10px;
+  text-align: center;
+  margin-left: 10px;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 890px) {
+  .toggle-button {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  .navbar-links {
+    display: none;
+    width: 100%;
+    height: 93vh;
+  }
+  .navbar-links ul {
+    width: 100%;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: space-evenly;
+        -ms-flex-pack: space-evenly;
+            justify-content: space-evenly;
+    padding-bottom: 50px;
+  }
+  .navbar-links li {
+    text-align: center;
+  }
+  .navbar-links li a {
+    font-size: 40px;
+    padding-bottom: 10px;
+    padding-right: 0;
+    margin-left: 0;
+  }
+  .navbar {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+  }
+  .navbar-links.active {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    overflow-y: hidden;
+  }
+}
+
+@media (max-width: 1700px) {
+  .navbar-links li a {
+    padding-right: 7.5vw;
+  }
+}
+
+@media (max-width: 1360px) {
+  .navbar-links li a {
+    padding-right: 6vw;
+  }
+}
+
+@media (max-width: 1200px) {
+  .navbar-links li a {
+    padding-right: 5vw;
+  }
+}
+
+@media (max-width: 1090px) {
+  .navbar-links li a {
+    padding-right: 3vw;
+  }
+}
+
+@media (max-width: 940px) {
+  .navbar-links li a {
+    padding-right: 2vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .artist-name h1 {
+    font-size: 3vh;
+  }
+  .navbar-links li a {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .navbar-links li a {
+    padding-right: 0;
+    font-size: 8vw;
+  }
+}
+
+@media (min-height: 1400px) {
+  .footer {
+    margin-top: 335px;
+  }
+  .row2 img {
+    width: 800px;
+    height: 800px;
+  }
+  .placeholder {
+    width: 800px;
+    height: 0px;
+  }
+}
+/*# sourceMappingURL=navbar-footer.css.map */
